@@ -1,7 +1,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00f7ff,100:7f5af0&height=180&section=header&text=Satyam%20Kumar&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=2800&pause=800&color=00F7FF&center=true&vCenter=true&width=720&lines=Satyam+Kumar" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=2800&pause=800&color=00F7FF&center=true&vCenter=true&width=720&lines=Hii+there+%F0%9F%91%8B" />
 </p>
 
 <p align="center">
