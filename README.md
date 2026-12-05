@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/terminal.svg" width="760" alt="Animated terminal intro" />
+  <img src="./assets/terminal-intro.svg" width="760" alt="Animated terminal intro" />
 </p>
 
 ---
@@ -16,7 +16,7 @@
   <a href="https://leetcode.com/u/isatyambhatt/"><img src="https://img.shields.io/badge/LeetCode-1900-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/></a>
   <a href="https://codeforces.com/profile/quagmiree"><img src="https://img.shields.io/badge/Codeforces-1473-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/></a>
   <a href="https://www.codechef.com/users/codigo25_nope"><img src="https://img.shields.io/badge/CodeChef-4★-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/></a>
-  <a href="https://www.geeksforgeeks.org/profile/satyambhatt?tab=activity"><img src="https://img.shields.io/badge/GFG-2500-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/></a>
+  <a href="https://www.geeksforgeeks.org/profile/satyambhatt?tab=activity"><img src="https://img.shields.io/badge/GFG-3037%20%7C%20751%20solved-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/></a>
 </p>
 
 <p align="center">
