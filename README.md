@@ -15,7 +15,7 @@
 <p align="center">
   <a href="https://leetcode.com/u/isatyambhatt/"><img src="https://img.shields.io/badge/LeetCode-1900-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/></a>
   <a href="https://codeforces.com/profile/quagmiree"><img src="https://img.shields.io/badge/Codeforces-1473-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/></a>
-  <a href="https://www.codechef.com/users/codigo25_nope"><img src="https://img.shields.io/badge/CodeChef-4★-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/></a>
+  <a href="https://www.codechef.com/users/codigo25_nope"><img src="https://img.shields.io/badge/CodeChef-4★-684273?style=for-the-badge&logo=codechef&logoColor=white"/></a>
   <a href="https://www.geeksforgeeks.org/profile/satyambhatt?tab=activity"><img src="https://img.shields.io/badge/GFG-3037-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/></a>
 </p>
 
