@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="330" viewBox="0 0 820 330">
+  <style>
+    .bg { fill: #0d1117; }
+    .bar { fill: #161b22; }
+    .t { font-family: 'Fira Code', 'JetBrains Mono', Consolas, monospace; font-size: 15px; fill: #c9d1d9; }
+    .p { fill: #00f7ff; }
+    .g { fill: #3fb950; }
+    .y { fill: #e3b341; }
+    .m { fill: #d2a8ff; }
+    .dim { fill: #8b949e; }
+    .line { opacity: 0; animation: show 0.01s forwards; }
+    @keyframes show { to { opacity: 1; } }
+    .l1 { animation-delay: 0.4s; }  .l2 { animation-delay: 1.1s; }
+    .l3 { animation-delay: 1.8s; }  .l4 { animation-delay: 2.3s; }
+    .l5 { animation-delay: 2.8s; }  .l6 { animation-delay: 3.3s; }
+    .l7 { animation-delay: 4.0s; }  .l8 { animation-delay: 4.6s; }
+    .l9 { animation-delay: 5.2s; }  .l10 { animation-delay: 5.8s; }
+    .cursor { animation: blink 1s steps(1) infinite; animation-delay: 6.2s; opacity: 0; }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+  </style>
+
+  <rect class="bg" width="820" height="330" rx="12"/>
+  <rect class="bar" width="820" height="36" rx="12"/>
+  <rect class="bar" y="24" width="820" height="12"/>
+  <circle cx="22" cy="18" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="18" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="18" r="6" fill="#27c93f"/>
+  <text x="410" y="23" text-anchor="middle" class="t dim" font-size="13">satyam@github: ~</text>
+
+  <text x="24" y="70" class="t line l1"><tspan class="p">➜</tspan> <tspan class="g">~</tspan> whoami</text>
+  <text x="24" y="95" class="t line l2">Satyam Kumar — builder of AI tools, full-stack apps &amp; fintech side quests</text>
+
+  <text x="24" y="130" class="t line l3"><tspan class="p">➜</tspan> <tspan class="g">~</tspan> cat stats.json</text>
+  <text x="24" y="155" class="t line l4"><tspan class="dim">{</tspan> <tspan class="m">"leetcode"</tspan>: <tspan class="y">1900</tspan>, <tspan class="m">"codeforces"</tspan>: <tspan class="y">1473</tspan>, <tspan class="m">"codechef"</tspan>: <tspan class="y">"4★"</tspan>, <tspan class="m">"gfg"</tspan>: <tspan class="y">2500</tspan> <tspan class="dim">}</tspan></text>
+
+  <text x="24" y="190" class="t line l5"><tspan class="p">➜</tspan> <tspan class="g">~</tspan> ls ~/projects --recent</text>
+  <text x="24" y="215" class="t line l6"><tspan class="y">finPilot/</tspan>   <tspan class="y">PatchFlow/</tspan>   <tspan class="y">Hirehawk/</tspan>   <tspan class="y">cybershield-ai/</tspan>   <tspan class="y">ChatSphere/</tspan></text>
+
+  <text x="24" y="250" class="t line l7"><tspan class="p">➜</tspan> <tspan class="g">~</tspan> ./motto.sh</text>
+  <text x="24" y="275" class="t line l8 g">Consistency is the key. 🔑</text>
+
+  <text x="24" y="310" class="t line l9"><tspan class="p">➜</tspan> <tspan class="g">~</tspan> </text>
+  <rect x="62" y="296" width="9" height="18" fill="#00f7ff" class="cursor"/>
+</svg>
