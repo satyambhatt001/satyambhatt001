@@ -10,7 +10,7 @@
 
 ---
 
-## ⚔️ Competitive Programming
+## Competitive Programming
 
 <p align="center">
   <a href="https://leetcode.com/u/isatyambhatt/"><img src="https://img.shields.io/badge/LeetCode-1900-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/></a>
@@ -25,7 +25,7 @@
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,python,java,js,ts,react,nodejs,express,mongodb,mysql,redis,docker,git,linux&perline=7" />
@@ -33,7 +33,7 @@
 
 ---
 
-## 📈 Activity
+## Activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=satyambhatt001&theme=tokyonight&hide_border=true" />
@@ -45,7 +45,7 @@
 
 ---
 
-## 🐍 Watch the snake eat my contributions
+## Watch the snake eat my contributions
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/satyambhatt001/satyambhatt001/output/github-contribution-grid-snake.svg" />
