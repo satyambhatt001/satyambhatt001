@@ -1,7 +1,7 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00f7ff,100:7f5af0&height=180&section=header&text=Satyam%20Kumar&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Code%20%E2%80%A2%20Compete%20%E2%80%A2%20Ship&descAlignY=58&descSize=18" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00f7ff,100:7f5af0&height=180&section=header&text=Satyam%20Kumar&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=2800&pause=800&color=00F7FF&center=true&vCenter=true&width=720&lines=Full-stack+developer+%26+AI+tinkerer;Competitive+programmer+%7C+LeetCode+1900;Building+finPilot%2C+PatchFlow+%26+Hirehawk;Consistency+is+the+key+%F0%9F%94%91" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=2800&pause=800&color=00F7FF&center=true&vCenter=true&width=720&lines=Satyam+Kumar" />
 </p>
 
 <p align="center">
@@ -29,19 +29,6 @@
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,python,java,js,ts,react,nodejs,express,mongodb,mysql,redis,docker,git,linux&perline=7" />
-</p>
-
----
-
-## 🚀 Featured Projects
-
-<p align="center">
-  <a href="https://github.com/satyambhatt001/finPilot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=satyambhatt001&repo=finPilot&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/satyambhatt001/PatchFlow"><img src="https://github-readme-stats.vercel.app/api/pin/?username=satyambhatt001&repo=PatchFlow&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/satyambhatt001/Hirehawk"><img src="https://github-readme-stats.vercel.app/api/pin/?username=satyambhatt001&repo=Hirehawk&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/satyambhatt001/cybershield-ai-network-defense"><img src="https://github-readme-stats.vercel.app/api/pin/?username=satyambhatt001&repo=cybershield-ai-network-defense&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/satyambhatt001/AI-Powered-Dashcam-Risk-Assessment-System-"><img src="https://github-readme-stats.vercel.app/api/pin/?username=satyambhatt001&repo=AI-Powered-Dashcam-Risk-Assessment-System-&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/satyambhatt001/ChatSphere"><img src="https://github-readme-stats.vercel.app/api/pin/?username=satyambhatt001&repo=ChatSphere&theme=tokyonight&hide_border=true" /></a>
 </p>
 
 ---
