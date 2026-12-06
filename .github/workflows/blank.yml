@@ -24,11 +24,14 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: satyambhatt001
 
-      - name: Collect 3D images
-        run: cp profile-3d-contrib/*.svg dist/
+      - name: Collect images
+        run: |
+          mkdir -p out
+          cp dist/*.svg out/
+          cp profile-3d-contrib/*.svg out/
 
       - uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_branch: output
-          publish_dir: dist
+          publish_dir: out
