@@ -33,14 +33,10 @@
 
 ---
 
-## Activity
+## My Contribution City
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=satyambhatt001&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=satyambhatt001&theme=tokyo-night&hide_border=true&area=true" />
+  <img src="https://raw.githubusercontent.com/satyambhatt001/satyambhatt001/output/profile-night-rainbow.svg" />
 </p>
 
 ---
